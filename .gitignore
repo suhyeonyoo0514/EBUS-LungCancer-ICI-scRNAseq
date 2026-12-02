@@ -1,0 +1,52 @@
+# Code-only repository: keep data, intermediate results and figures out of version control.
+# Scripts write their outputs to the working directory, so run them outside this repository or rely on these rules.
+
+# data and result tables
+*.csv
+*.tsv
+*.txt
+*.gz
+*.xlsx
+*.xls
+*.gct
+*.json
+*.mtx
+*.h5
+*.h5ad
+*.h5seurat
+*.loom
+*.rds
+*.RDS
+*.rda
+*.RData
+*.qs
+*.feather
+*.parquet
+*.zip
+*.tar
+
+# figures
+*.png
+*.pdf
+*.svg
+*.tif
+*.tiff
+*.jpg
+*.jpeg
+
+# tool output folders
+parameter_search_*/
+*/infercnv_*/
+*/freemuxlet_output_*/
+
+# R / Python / editor files
+.Rhistory
+.Rproj.user/
+*.Rproj
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
